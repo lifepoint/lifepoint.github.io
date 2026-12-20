@@ -71,6 +71,9 @@
       <a target="_blank" href="{{ site.facebook }}" class="cabin-social-link"><span class="social_facebook_square"></span></a>
       <a target="_blank" href="{{ site.instagram }}" class="cabin-social-link"><span class="social_instagram_square"></span></a>
       <a target="_blank" href="{{ site.spotify }}" class="cabin-social-link"><span class="social_spotify_square"></span></a>
+      {% if site.apple_podcasts and site.apple_podcasts != "" %}
+      <a target="_blank" rel="noopener" href="{{ site.apple_podcasts }}" class="cabin-social-link" aria-label="Apple Podcasts">{% include icons/apple-podcasts.svg %}</a>
+      {% endif %}
     </div>
   </div>
 </nav>

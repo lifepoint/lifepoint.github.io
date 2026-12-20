@@ -11,7 +11,8 @@ url:              http://lifepointoakdale.org
 baseurl:          "/"
 
 # Custom vars
-spotify:          https://open.spotify.com/user/lifepointoakdale
+spotify:          https://open.spotify.com/show/2LVvayGRvtCTRLwcEmA7yW
+apple_podcasts:   https://podcasts.apple.com/us/podcast/lifepoint-church/id1702733732
 facebook:         https://facebook.com/lifepointoakdale
 instagram:        https://instagram.com/lifepointoakdale
 setlister:        http://setlister.lifepointoakdale.org/setlists
